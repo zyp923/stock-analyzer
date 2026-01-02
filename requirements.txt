@@ -1,0 +1,9 @@
+streamlit
+akshare
+pandas
+numpy
+yfinance
+plotly
+requests
+xlrd
+openpyxl
